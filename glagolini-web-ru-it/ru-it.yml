@@ -1,0 +1,214 @@
+meta:
+  quiz:
+    correct_1:
+      - correct
+      - ending
+    correct_2:
+      - correct_ending
+    wrong:
+      - incorrect
+
+  forma:
+    text_from: verbs_intro
+    text_between: three_steps_left
+    text_last: final_message
+    text_wrong: incorrect
+
+
+intro:
+  renderer: intro
+  text: "Ciao!👋 Ну что, приступим к погружению в 🇮🇹 итальянский?"
+  image: intro.jpg
+  button:
+    label: "Inizia"
+    action: "course/start"
+
+course:
+  - renderer: choice
+    name: start
+    params:
+      image:
+      text: "Scegli il verbo che vuoi praticare"
+      choices:
+        - label: Parlare
+          action: course/parlare
+        - label: Lavorare
+          action: course/lavorare
+        - label: Correre
+          action: course/correre
+        - label: Pensare
+          action: course/pensare
+        - label: Vivere
+          action: course/vivere
+
+
+  - renderer: quiz
+    name: parlare
+    params:
+      path: Level 1/1 - Parlare
+      image: 0.jpg
+      text_from: action
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: Parlare.mp3
+        action: forma/parlare
+
+  - renderer: quiz
+    name: lavorare
+    params:
+      path: Level 1/2 - Lavorare
+      image: 0.jpg
+      text_from: action
+      question_image: 2(2).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: Lavorare.mp3
+        action: forma/lavorare
+
+
+forma:
+  - renderer: forma
+    name: parlare
+    menu:
+      - "{{blue_dot}} Presente (...)"
+      - "{{green_dot}}/{{red_dot}} Passato Prossimo (...)"
+    params:
+      translation: "Говорить"
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: Level 1/1 - Parlare/Presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: Parlare_1_presente.MP3
+        - label: Passato Prossimo
+          path: Level 1/1 - Parlare/Passato Prossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: Parlare_1_passato_prossimo.MP3
+  - renderer: forma
+    name: lavorare
+    menu:
+      - "{{blue_dot}} Presente (...)"
+      - "{{green_dot}}/{{red_dot}} Passato Prossimo (...)"
+    params:
+      translation: "Работать"
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: Level 1/2 - Lavorare/Presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: Parlare_1_presente.MP3
+        - label: Passato Prossimo
+          path: Level 1/2 - Lavorare/Passato Prossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: Parlare_1_passato_prossimo.MP3
+
+end:
+  renderer: end
+  text: "Corso completato, complimenti!"
+  image: images/end.png
+
+action: "подбери правильный корень глагола к действию на изображении"
+
+correct:
+  - "Это правильный ответ!"
+  - "Assolutamente corretto!"
+  - "Perfetto! Всё верно"
+  - "Benissimo! Ты точно определил/а."
+  - "Esatto! Именно так"
+
+incorrect:
+  - "Попробуй ещё раз🙌"
+  - "Будь внимательней 🕵🏻‍♂️"
+  - "Не совсем — давай попробуем ещё раз"
+  - "Что-то не так, проверь всё ли сходится🤔"
+  - "Посмотри внимательнее, вдруг на карточке есть условные обозначения, которые помогут тебе определить 🕵🏻 правильный вариант?"
+  - "Почти, постарайся вспомнить"
+  - "Не совсем, посмотри внимательно, всё ли совпадает?"
+  - "Это неверный ответ, но ты обязательно справишься — я в тебя верю!"
+  - "Давай попробуем ещё разок!"
+  - "Посмотри внимательно👀, может тут есть подсказки?"
+  - "Давай подумаем ещё?"
+  - "Не совсем так — давай ещё раз посмотрим внимательно 👀"
+  - "Чуть-чуть мимо, но ты на правильном пути. Попробуй ещё раз ✏️"
+  - "Здесь что-то не сходится. Подумай хорошенько 🤔"
+  - "Пока неверно, но на ошибках лучше всего запоминается. Попробуем ещё? 🙂"
+  - "На этот раз не попал(a) в цель 🎯 Попробуй посмотреть внимательно."
+  - "Почти! Проверь, всё ли совпадает 🔁"
+  - "Подумай хорошенько!"
+  - "Ты уверен(а), что здесь всё совпадает?"
+
+ending:
+  - "Теперь..."
+
+correct_ending:
+  - "Benissimo! Всё верно, можешь прослушать 🔊 произношение глагола от носителя языка и приступать к спряжению."
+
+three_steps_left:
+  - "Bravo/a! Осталось ещё 3 местоимения🔜"
+  - "Bravo/a! Осталось не так много"
+  - "Fantastico! Ты в середине пути 🔜"
+  - "Benissimo! Давай проработаем ещё 3 местоимения"
+  - "Fantastico!🤩 Пройдём ещё 3 местоимения?"
+  - "Meraviglioso! Продолжим в том же духе ещё с 3 местоимениями?"
+  - "Figo! Давай 🏃‍➡️ поднажмём?"
+  - "Corretto!👌 А теперь ещё 3 местоимения"
+  - "Ottimo! Осталось совсем немного — ещё 3 местоимения, и этот блок будет покорён 💪"
+  - "Perfetto! Мы почти у финиша — разберём ещё 3 местоимения и перейдём дальше 🚀"
+  - "Bene! Ты уже проделал(а) большую работу, впереди всего 3 местоимения 🤏"
+  - "Grande! Давай добьём этот блок — осталось только 3 местоимения, справишься? 😌"
+  - "Super! Осталось всего три шага — разберёмся с ними, и, считай, эта форма глагола покорена💫"
+  - "Andiamo avanti!👣 Ещё  всего лишь 3 местоимения"
+  - "Пройдена половина пути, но, отмечу — ты справляешься всё лучше и лучше!"
+
+final_message:
+  - "У тебя отлично получилось!🎊\n\n Хочешь закрепить пройденное, выбрать другое время глагола или выбрать другой глагол?"
+  - "Fantastico! Ты завершил(а) этот блок 🎉\n\n Хочешь закрепить пройденное, выбрать другую грамматическую форму глагола, пройти викторину или выбрать другой глагол?"
+  - "Bravo/a! Весь этап пройден 💪\n\n Хочешь закрепить пройденное, выбрать другую форму глагола, пройти викторину или выбрать другой глагол?"
+  - "Отличная работа, этот блок пройден✅\n\n Хочешь закрепить материал, выбрать другую грамматическую форму глагола, пройти викторину или выбрать другой глагол?"
+  - "Всё готово! Ты успешно проспрягал(а) глагол во всех формах.\n\n Готов(а) к новому вызову? 🚀 Хочешь закрепить пройденное, выбрать другую форму глагола, пройти викторину или выбрать другой глагол?"
+
+verbs_intro: |
+  Прежде чем...
+  
+  {{blue_dot}} Presente (...)
+  {{green_dot}}/{{red_dot}} Passato Prossimo (...)
+  {{yellow_dot}} Imperfetto (...)
+  {{violet_dot}} Futuro Semplice (...)
+  {{orange_dot}} Imperativo presente (...)
+  
+forma_text:
+  - "Давай 1...."
+  - "Давай 2...."
