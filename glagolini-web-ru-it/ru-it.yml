@@ -30,16 +30,12 @@ course:
       image:
       text: "Scegli il verbo che vuoi praticare"
       choices:
-        - label: Parlara
+        - label: Immaginare
+          action: course/immaginare
+        - label: Parlare
           action: course/parlare
         - label: Lavorare
           action: course/lavorare
-        - label: Correre
-          action: course/correre
-        - label: Pensare
-          action: course/pensare
-        - label: Vivere
-          action: course/vivere
 
 
   - renderer: quiz
