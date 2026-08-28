@@ -77,7 +77,6 @@ forma:
       translation: "Говорить"
       tenses:
         - label: Presente
-          text_from: forma_text
           path: Level 1/1 - Parlare/Presente
           images:
             - 1(2).jpg
@@ -108,7 +107,6 @@ forma:
       translation: "Работать"
       tenses:
         - label: Presente
-          text_from: forma_text
           path: Level 1/2 - Lavorare/Presente
           images:
             - 1(2).jpg
