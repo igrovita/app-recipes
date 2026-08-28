@@ -7,6 +7,7 @@ meta:
       - correct_ending
     wrong:
       - incorrect
+    text_from: action
 
   forma:
     text_from: verbs_intro
@@ -43,7 +44,6 @@ course:
     params:
       path: Level 1/1 - Parlare
       image: 0.jpg
-      text_from: action
       question_image: 1(1).jpg
       correct_1:
         image: 2(1).jpg
@@ -57,7 +57,6 @@ course:
     params:
       path: Level 1/2 - Lavorare
       image: 0.jpg
-      text_from: action
       question_image: 2(2).jpg
       correct_1:
         image: 2(1).jpg
