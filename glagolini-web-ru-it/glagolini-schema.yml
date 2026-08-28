@@ -1,0 +1,207 @@
+# =============================================================================
+# SCHEMA DELLA RICETTA GLAGOLINI
+# =============================================================================
+# La ricetta è un file YAML (es. ru-it.yml) che descrive il corso:
+# l'app (VITE_RECIPE, o la copia bundled in src/lib/content/ru-it.yml) la
+# carica all'avvio e la interpreta come una macchina a stati di "nodi".
+#
+# Ogni nodo ha:
+#   renderer  - il componente Svelte che lo visualizza
+#               (intro, choice, quiz, forma, end)
+#   params    - i dati passati al renderer (nei nodi di tipo lista)
+#   name      - l'identificativo del nodo dentro una sezione di tipo lista
+#
+# Le sezioni di primo livello sono di due tipi:
+#   SINGLETON (mappa): nodi unici, puntati come "sezione" (es. intro, end)
+#   LISTA: elenco di nodi, puntati come "sezione/nome" (es. course/parlare)
+#
+# Le sezioni restanti (action, correct, incorrect, ...) sono LISTE DI TESTI
+# riutilizzabili, referenziate dai nodi tramite i campi text_from e da meta.*.
+#
+# CONVENZIONI GENERALI
+# --------------------
+# - {{colore_dot}} dentro un testo viene reso come un pallino colorato
+#   (blue, green, red, yellow, violet, orange; vedi layout.css).
+# - Le liste di testi funzionano da "alternative": il renderer ne pesca
+#   una voce a caso ad ogni uso. Una stringa semplice passa com'è.
+# - "(N)" nel nome di un file immagine indica la zona corretta:
+#   quiz: N in 1-3, terzi verticali dall'alto verso il basso;
+#   forma: N in 1-3, colonne orizzontali, solo nella striscia inferiore
+#   (20%) dell'immagine che contiene le tre risposte disegnate.
+# - I media (immagini/audio) sono risolti contro VITE_ASSET_BASE
+#   (o /api/v1/assets in dev) come: <path-del-nodo>/<nome-file>.
+# - Ogni azione "sezione/nome" punta a un altro nodo della ricetta;
+#   "course/start" è il menu di scelta dei verbi.
+# - Il primo verbo di course/start è gratuito; gli altri richiedono il login.
+# - Il progresso intra-nodo è persistito (localStorage + server) e un
+#   refresh riprende da dove l'utente era rimasto.
+# =============================================================================
+
+meta:
+  # Default per il renderer quiz.
+  quiz:
+    # Sezioni testo mostrate dopo la risposta corretta alla domanda.
+    correct_1: [correct, ending]
+    # Sezioni testo mostrate nello step finale del quiz.
+    correct_2: [correct_ending]
+    # Sezioni testo per il popup di risposta errata.
+    wrong: [incorrect]
+    # DEFAULT: sezione da cui pescare il testo della domanda, usata quando
+    # il nodo quiz NON specifica il proprio params.text_from.
+    text_from: action
+
+  # Default per il renderer forma.
+  forma:
+    # Sezione testo introduttiva del MENU di scelta del tempo verbale.
+    # NB: è il testo del menu, non dei singoli tempi.
+    text_from: verbs_intro
+    # DEFAULT: sezione da cui pescare il testo di un tempo verbale, usata
+    # quando il tempo NON specifica il proprio text_from.
+    text_tense: forma_text
+    # Popup di incoraggiamento ogni 3 immagini risolte.
+    text_between: three_steps_left
+    # Testo finale mostrato nello step "soluzione".
+    text_last: final_message
+    # Popup di risposta errata.
+    text_wrong: incorrect
+
+# -----------------------------------------------------------------------------
+# NODO SINGLETON: intro (schermata di benvenuto)
+# -----------------------------------------------------------------------------
+intro:
+  renderer: intro
+  text: "Testo di benvenuto (può contenere {{blue_dot}} ecc.)"
+  image: intro.jpg          # immagine alla radice degli asset
+  button:
+    label: "Inizia"
+    action: "course/start"  # nodo di destinazione del bottone
+
+# -----------------------------------------------------------------------------
+# SEZIONE LISTA: course (un nodo per voce: menu + quiz dei verbi)
+# -----------------------------------------------------------------------------
+course:
+  # NODO choice: menu di scelta del verbo. Il nome "start" è convenzione:
+  # "course/start" è il menu principale.
+  - renderer: choice
+    name: start
+    params:
+      text: "Scegli il verbo che vuoi praticare"
+      image:                # opzionale (vuoto = nessuna immagine)
+      choices:
+        # Il PRIMO choice è il verbo gratuito; gli altri richiedono login.
+        # Il bottone mostra uno scrigno chiuso finché il verbo non è
+        # completato (quiz + tutti i tempi del suo nodo forma), poi
+        # mostra la label (il nome del verbo).
+        - label: Parlare
+          action: course/parlare   # punta al quiz del verbo
+
+  # NODO quiz: sequenza domanda -> conferma 1 -> conferma 2 (finale).
+  - renderer: quiz
+    name: parlare           # = nome del verbo; usato per puntatori e progresso
+    params:
+      path: Level 1/1 - Parlare   # cartella degli asset di questo nodo
+      image: 0.jpg                # immagine di apertura (opzionale)
+      # OPZIONALE: sezione testo della domanda. Se omessa, vale
+      # meta.quiz.text_from.
+      text_from: action
+      # Immagine cliccabile della domanda; "(N)" = terzo corretto (1-3,
+      # dall'alto). Clic corretto -> step correct1; errato -> popup wrong.
+      question_image: 1(1).jpg
+      correct_1:
+        # Immagine cliccabile del secondo step (stessa convenzione "(N)").
+        image: 2(1).jpg
+      correct_2:                  # step finale (non cliccabile)
+        image: 3.jpg
+        audio: Parlare.mp3        # bottone "Ascolta" (opzionale)
+        action: forma/parlare     # bottone "форма глагола" -> nodo forma;
+                                  # da qui il renderer legge anche la
+                                  # traduzione (params.translation del forma)
+
+# -----------------------------------------------------------------------------
+# SEZIONE LISTA: forma (coniugazione di un verbo, un nodo per verbo)
+# -----------------------------------------------------------------------------
+forma:
+  - renderer: forma
+    name: parlare                 # deve corrispondere al nome usato in course
+    # Voci del menu di scelta del tempo (mostrate nella fase "menu",
+    # nello stesso ordine di params.tenses).
+    menu:
+      - "{{blue_dot}} Presente (...)"
+      - "{{green_dot}}/{{red_dot}} Passato Prossimo (...)"
+    params:
+      translation: "Говорить"     # traduzione mostrata nel menu e nel quiz
+      tenses:
+        - label: Presente         # chiave del progresso: riordinare i tempi
+                                  # non perde il completamento (basato su label)
+          # OPZIONALE: sezione testo del tempo. Se omessa, vale
+          # meta.forma.text_tense.
+          text_from: forma_text
+          path: Level 1/1 - Parlare/Presente   # cartella asset del tempo
+          images:                 # sequenza di esercizi; "(N)" = colonna
+            - 1(2).jpg            # corretta (1-3) nella striscia inferiore
+            - 2(3).jpg
+            # ... ogni 3 risposte corrette: popup meta.forma.text_between;
+            # completata la lista: fase "solution".
+          solution: 0.jpg         # immagine di riepilogo (fase solution)
+          audio: Parlare_1_presente.MP3        # bottone "Ascolta" (opzionale)
+        - label: Passato Prossimo
+          path: Level 1/1 - Parlare/Passato Prossimo
+          images:
+            - 1(2).jpg
+          solution: 0.jpg
+          audio: Parlare_1_passato_prossimo.MP3
+
+# -----------------------------------------------------------------------------
+# NODO SINGLETON: end (fine corso: azzera il progresso e torna a course/start)
+# -----------------------------------------------------------------------------
+end:
+  renderer: end
+  text: "Corso completato, complimenti!"
+  image: images/end.png
+
+# -----------------------------------------------------------------------------
+# SEZIONI DI TESTI RIUTILIZZABILI (liste di alternative pescate a caso)
+# -----------------------------------------------------------------------------
+
+# Testo di default della domanda del quiz (meta.quiz.text_from).
+action: "подбери правильный корень глагола к действию на изображении"
+
+# Conferme della risposta corretta (meta.quiz.correct_1).
+correct:
+  - "Это правильный ответ!"
+  # - "..."
+
+# Messaggi di errore (meta.quiz.wrong, meta.forma.text_wrong).
+incorrect:
+  - "Попробуй ещё раз🙌"
+  # - "..."
+
+# Riga di raccordo dopo correct_1 (meta.quiz.correct_1).
+ending:
+  - "Теперь..."
+
+# Testo dello step finale del quiz (meta.quiz.correct_2).
+correct_ending:
+  - "Benissimo! Всё верно..."
+
+# Incoraggiamento ogni 3 esercizi (meta.forma.text_between).
+three_steps_left:
+  - "Bravo/a! Осталось ещё 3 местоимения🔜"
+  # - "..."
+
+# Testo della fase solution del forma (meta.forma.text_last).
+final_message:
+  - "У тебя отлично получилось!🎊 ..."
+  # - "..."
+
+# Introduzione del menu dei tempi (meta.forma.text_from); blocco
+# multilinea con pallini colorati.
+verbs_intro: |
+  Прежде чем...
+
+  {{blue_dot}} Presente (...)
+
+# Testi dei singoli tempi (meta.forma.text_tense e text_from espliciti).
+forma_text:
+  - "Давай 1...."
+  - "Давай 2...."
