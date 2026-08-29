@@ -65,6 +65,15 @@ meta:
     # Popup di risposta errata.
     text_wrong: incorrect
 
+  # Renderer usato per la sezione q_a dei tempi: dichiarato una sola
+  # volta qui invece di ripetere `renderer:` in ogni tempo.
+  q_a:
+    renderer: q_a
+    # sezioni testo per il feedback, come negli altri renderer.
+    correct: q_a_correct
+    wrong: q_a_wrong
+
+
 # -----------------------------------------------------------------------------
 # NODO SINGLETON: intro (schermata di benvenuto)
 # -----------------------------------------------------------------------------
@@ -144,6 +153,19 @@ forma:
             # completata la lista: fase "solution".
           solution: 0.jpg         # immagine di riepilogo (fase solution)
           audio: Parlare_1_presente.MP3        # bottone "Ascolta" (opzionale)
+          q_a:
+            - question: "Come si dice «io parlo»?"
+              answers:
+                # Esattamente UNA risposta termina con "*": è la corretta.
+                # La posizione nel file non conta: il renderer mescola.
+                - "я говорю*"
+                - "я говоришь"
+                - "я говорит"
+            - question: "Come si dice «tu parli»?"
+              answers:
+                - "ты говоришь*"
+                - "ты говорю"
+                - "ты говорит"
         - label: Passato Prossimo
           path: Level 1/1 - Parlare/Passato Prossimo
           images:
@@ -205,3 +227,9 @@ verbs_intro: |
 forma_text:
   - "Давай 1...."
   - "Давай 2...."
+
+# Testi del renderer q_a
+q_a_correct:
+  - QA giusto!
+q_a_wrong:
+  - QA sbagliato!

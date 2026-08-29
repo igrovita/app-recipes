@@ -16,6 +16,11 @@ meta:
     text_wrong: incorrect
     text_tense: forma_text
 
+  q_a:
+    renderer: q_a
+    # sezioni testo per il feedback, come negli altri renderer.
+    correct: q_a_correct
+    wrong: q_a_wrong
 
 intro:
   renderer: intro
@@ -38,7 +43,6 @@ course:
           action: course/lavorare
         - label: Andare
           action: course/andare
-
 
   - renderer: quiz
     name: parlare
@@ -66,7 +70,6 @@ course:
         audio: Lavorare.mp3
         action: forma/lavorare
 
-
 forma:
   - renderer: forma
     name: parlare
@@ -87,6 +90,18 @@ forma:
             - 6(1).jpg
           solution: 0.jpg
           audio: Parlare_1_presente.MP3
+          q_a:
+            - question: Alessandro (parlare) con i clienti internazionali la prossima settimana
+              answers:
+                - parlerò
+                - parlerete
+                - parlerà*
+            - question: Durante la presentazione voi (parlare) del nuovo concept.
+              answers:
+                - parlerete
+                - parleremo*
+                - parliamo
+                - parlammo
         - label: Passato Prossimo
           path: Level 1/1 - Parlare/Passato Prossimo
           images:
@@ -98,6 +113,7 @@ forma:
             - 6(1).jpg
           solution: 0.jpg
           audio: Parlare_1_passato_prossimo.MP3
+
   - renderer: forma
     name: lavorare
     menu:
@@ -206,3 +222,9 @@ verbs_intro: |
 forma_text:
   - "Давай 1...."
   - "Давай 2...."
+
+# Testi del renderer q_a
+q_a_correct:
+  - QA giusto!
+q_a_wrong:
+  - QA sbagliato!
