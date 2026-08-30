@@ -24,7 +24,7 @@ meta:
 
 intro:
   renderer: intro
-  text: "Ciao!👋 Ну что, приступим к погружению в 🇮🇹 итальянский?"
+  text: "Ciao!👋Buongiorno Ну что, приступим к погружению в 🇮🇹 итальянский?"
   image: intro.jpg
   button:
     label: "Inizia"
