@@ -11,20 +11,15 @@ meta:
 
   forma:
     text_from: verbs_intro
+    text_tense: forma_text
     text_between: three_steps_left
     text_last: final_message
     text_wrong: incorrect
-    text_tense: forma_text
 
-  q_a:
-    renderer: q_a
-    # sezioni testo per il feedback, come negli altri renderer.
-    correct: q_a_correct
-    wrong: q_a_wrong
 
 intro:
   renderer: intro
-  text: "Ciao!👋Buongiorno Ну что, приступим к погружению в 🇮🇹 итальянский?"
+  text: "Ciao!👋 Ну что, приступим к погружению в 🇮🇹 итальянский?"
   image: intro.jpg
   button:
     label: "Inizia"
@@ -35,52 +30,719 @@ course:
     name: start
     params:
       image:
-      text: "Scegli il verbo che vuoi praticare"
+      text: Scegli il verbo che vuoi praticare
       choices:
         - label: Parlare
           action: course/parlare
-        - label: Lavorare
-          action: course/lavorare
         - label: Andare
           action: course/andare
-
+        - label: Aprire
+          action: course/aprire
+        - label: Avere
+          action: course/avere
+        - label: Ballare
+          action: course/ballare
+        - label: Bere
+          action: course/bere
+        - label: Capire
+          action: course/capire
+        - label: Cercare
+          action: course/cercare
+        - label: Chiamare
+          action: course/chiamare
+        - label: Chiedere
+          action: course/chiedere
+        - label: Chiudere
+          action: course/chiudere
+        - label: Conoscere
+          action: course/conoscere
+        - label: Correre
+          action: course/correre
+        - label: Credere
+          action: course/credere
+        - label: Crescere
+          action: course/crescere
+        - label: Dare
+          action: course/dare
+        - label: Dimenticare
+          action: course/dimenticare
+        - label: Dipendere
+          action: course/dipendere
+        - label: Dire
+          action: course/dire
+        - label: Dormire
+          action: course/dormire
+        - label: Dovere
+          action: course/dovere
+        - label: Essere
+          action: course/essere
+        - label: Fare
+          action: course/fare
+        - label: Finire
+          action: course/finire
+        - label: Iniziare
+          action: course/iniziare
+        - label: Lavorare
+          action: course/lavorare
+        - label: Leggere
+          action: course/leggere
+        - label: Mangiare
+          action: course/mangiare
+        - label: Mettere
+          action: course/mettere
+        - label: Nascere
+          action: course/nascere
+        - label: Partire
+          action: course/partire
+        - label: Piacere
+          action: course/piacere
+        - label: Portare
+          action: course/portare
+        - label: Potere
+          action: course/potere
+        - label: Prendere
+          action: course/prendere
+        - label: Ridere
+          action: course/ridere
+        - label: Ripetere
+          action: course/ripetere
+        - label: Rispondere
+          action: course/rispondere
+        - label: Sapere
+          action: course/sapere
+        - label: Scrivere
+          action: course/scrivere
+        - label: Sentire
+          action: course/sentire
+        - label: Stare
+          action: course/stare
+        - label: Studiare
+          action: course/studiare
+        - label: Tornare
+          action: course/tornare
+        - label: Trovare
+          action: course/trovare
+        - label: Vendere
+          action: course/vendere
+        - label: Venire
+          action: course/venire
+        - label: Viaggiare
+          action: course/viaggiare
+        - label: Vivere
+          action: course/vivere
+        - label: Volere
+          action: course/volere
   - renderer: quiz
     name: parlare
     params:
-      path: Level 1/1 - Parlare
+      path: parlare
       image: 0.jpg
       question_image: 1(1).jpg
       correct_1:
         image: 2(1).jpg
       correct_2:
         image: 3.jpg
-        audio: Parlare.mp3
+        audio: parlare.mp3
         action: forma/parlare
-
   - renderer: quiz
-    name: lavorare
+    name: andare
     params:
-      path: Level 1/2 - Lavorare
+      path: andare
       image: 0.jpg
-      question_image: 2(2).jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: andare.mp3
+        action: forma/andare
+  - renderer: quiz
+    name: aprire
+    params:
+      path: aprire
+      image: 0.jpg
+      question_image: 1(3).jpg
       correct_1:
         image: 2(1).jpg
       correct_2:
         image: 3.jpg
-        audio: Lavorare.mp3
+        audio: aprire.mp3
+        action: forma/aprire
+  - renderer: quiz
+    name: avere
+    params:
+      path: avere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: avere.mp3
+        action: forma/avere
+  - renderer: quiz
+    name: ballare
+    params:
+      path: ballare
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: ballare.mp3
+        action: forma/ballare
+  - renderer: quiz
+    name: bere
+    params:
+      path: bere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: bere.mp3
+        action: forma/bere
+  - renderer: quiz
+    name: capire
+    params:
+      path: capire
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: capire.mp3
+        action: forma/capire
+  - renderer: quiz
+    name: cercare
+    params:
+      path: cercare
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: cercare.mp3
+        action: forma/cercare
+  - renderer: quiz
+    name: chiamare
+    params:
+      path: chiamare
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: chiamare.mp3
+        action: forma/chiamare
+  - renderer: quiz
+    name: chiedere
+    params:
+      path: chiedere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: chiedere.mp3
+        action: forma/chiedere
+  - renderer: quiz
+    name: chiudere
+    params:
+      path: chiudere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: chiudere.mp3
+        action: forma/chiudere
+  - renderer: quiz
+    name: conoscere
+    params:
+      path: conoscere
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: conoscere.mp3
+        action: forma/conoscere
+  - renderer: quiz
+    name: correre
+    params:
+      path: correre
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: correre.mp3
+        action: forma/correre
+  - renderer: quiz
+    name: credere
+    params:
+      path: credere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: credere.mp3
+        action: forma/credere
+  - renderer: quiz
+    name: crescere
+    params:
+      path: crescere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: crescere.mp3
+        action: forma/crescere
+  - renderer: quiz
+    name: dare
+    params:
+      path: dare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: dare.mp3
+        action: forma/dare
+  - renderer: quiz
+    name: dimenticare
+    params:
+      path: dimenticare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: dimenticare.mp3
+        action: forma/dimenticare
+  - renderer: quiz
+    name: dipendere
+    params:
+      path: dipendere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: dipendere.mp3
+        action: forma/dipendere
+  - renderer: quiz
+    name: dire
+    params:
+      path: dire
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: dire.mp3
+        action: forma/dire
+  - renderer: quiz
+    name: dormire
+    params:
+      path: dormire
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: dormire.mp3
+        action: forma/dormire
+  - renderer: quiz
+    name: dovere
+    params:
+      path: dovere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: dovere.mp3
+        action: forma/dovere
+  - renderer: quiz
+    name: essere
+    params:
+      path: essere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: essere.mp3
+        action: forma/essere
+  - renderer: quiz
+    name: fare
+    params:
+      path: fare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: fare.mp3
+        action: forma/fare
+  - renderer: quiz
+    name: finire
+    params:
+      path: finire
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: finire.mp3
+        action: forma/finire
+  - renderer: quiz
+    name: iniziare
+    params:
+      path: iniziare
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: iniziare.mp3
+        action: forma/iniziare
+  - renderer: quiz
+    name: lavorare
+    params:
+      path: lavorare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: lavorare.mp3
         action: forma/lavorare
+  - renderer: quiz
+    name: leggere
+    params:
+      path: leggere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: leggere.mp3
+        action: forma/leggere
+  - renderer: quiz
+    name: mangiare
+    params:
+      path: mangiare
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: mangiare.mp3
+        action: forma/mangiare
+  - renderer: quiz
+    name: mettere
+    params:
+      path: mettere
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: mettere.mp3
+        action: forma/mettere
+  - renderer: quiz
+    name: nascere
+    params:
+      path: nascere
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: nascere.mp3
+        action: forma/nascere
+  - renderer: quiz
+    name: partire
+    params:
+      path: partire
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: partire.mp3
+        action: forma/partire
+  - renderer: quiz
+    name: piacere
+    params:
+      path: piacere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: piacere.mp3
+        action: forma/piacere
+  - renderer: quiz
+    name: portare
+    params:
+      path: portare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: portare.mp3
+        action: forma/portare
+  - renderer: quiz
+    name: potere
+    params:
+      path: potere
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: potere.mp3
+        action: forma/potere
+  - renderer: quiz
+    name: prendere
+    params:
+      path: prendere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: prendere.mp3
+        action: forma/prendere
+  - renderer: quiz
+    name: ridere
+    params:
+      path: ridere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: ridere.mp3
+        action: forma/ridere
+  - renderer: quiz
+    name: ripetere
+    params:
+      path: ripetere
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: ripetere.mp3
+        action: forma/ripetere
+  - renderer: quiz
+    name: rispondere
+    params:
+      path: rispondere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(1).jpg
+      correct_2:
+        image: 3.jpg
+        audio: rispondere.mp3
+        action: forma/rispondere
+  - renderer: quiz
+    name: sapere
+    params:
+      path: sapere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: sapere.mp3
+        action: forma/sapere
+  - renderer: quiz
+    name: scrivere
+    params:
+      path: scrivere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: scrivere.mp3
+        action: forma/scrivere
+  - renderer: quiz
+    name: sentire
+    params:
+      path: sentire
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: sentire.mp3
+        action: forma/sentire
+  - renderer: quiz
+    name: stare
+    params:
+      path: stare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: stare.mp3
+        action: forma/stare
+  - renderer: quiz
+    name: studiare
+    params:
+      path: studiare
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: studiare.mp3
+        action: forma/studiare
+  - renderer: quiz
+    name: tornare
+    params:
+      path: tornare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: tornare.mp3
+        action: forma/tornare
+  - renderer: quiz
+    name: trovare
+    params:
+      path: trovare
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: trovare.mp3
+        action: forma/trovare
+  - renderer: quiz
+    name: vendere
+    params:
+      path: vendere
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: vendere.mp3
+        action: forma/vendere
+  - renderer: quiz
+    name: venire
+    params:
+      path: venire
+      image: 0.jpg
+      question_image: 1(3).jpg
+      correct_1:
+        image: 2.jpg
+      correct_2:
+        audio: venire.mp3
+        action: forma/venire
+  - renderer: quiz
+    name: viaggiare
+    params:
+      path: viaggiare
+      image: 0.jpg
+      question_image: 1(1).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: viaggiare.mp3
+        action: forma/viaggiare
+  - renderer: quiz
+    name: vivere
+    params:
+      path: vivere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(2).jpg
+      correct_2:
+        image: 3.jpg
+        audio: vivere.mp3
+        action: forma/vivere
+  - renderer: quiz
+    name: volere
+    params:
+      path: volere
+      image: 0.jpg
+      question_image: 1(2).jpg
+      correct_1:
+        image: 2(3).jpg
+      correct_2:
+        image: 3.jpg
+        audio: volere.mp3
+        action: forma/volere
+
 
 forma:
   - renderer: forma
     name: parlare
     menu:
-      - "{{blue_dot}} Presente (...)"
-      - "{{green_dot}}/{{red_dot}} Passato Prossimo (...)"
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
     params:
-      translation: "Говорить"
+      translation: Говорить
       tenses:
         - label: Presente
-          path: Level 1/1 - Parlare/Presente
+          text_from: forma_text
+          path: parlare/presente
           images:
             - 1(2).jpg
             - 2(3).jpg
@@ -89,61 +751,3474 @@ forma:
             - 5(3).jpg
             - 6(1).jpg
           solution: 0.jpg
-          audio: Parlare_1_presente.MP3
-          q_a:
-            - question: Alessandro (parlare) con i clienti internazionali la prossima settimana
-              answers:
-                - parlerò
-                - parlerete
-                - parlerà*
-            - question: Durante la presentazione voi (parlare) del nuovo concept.
-              answers:
-                - parlerete
-                - parleremo*
-                - parliamo
-                - parlammo
+          audio: parlare_1_presente.mp3
         - label: Passato Prossimo
-          path: Level 1/1 - Parlare/Passato Prossimo
+          path: parlare/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: parlare_2_passato.mp3
+        - label: Imperfetto
+          path: parlare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: parlare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: parlare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: parlare_4_futuro.mp3
+        - label: Imperativo presente
+          path: parlare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: parlare_5_imperativo.mp3
+  - renderer: forma
+    name: andare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: andare/presente
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: andare_1_presente.mp3
+        - label: Passato Prossimo
+          path: andare/passatoprossimo
           images:
             - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+            - 8(2).jpg
+            - 9(3).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: andare_2_passato_женск.mp3
+        - label: Imperfetto
+          path: andare/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: andare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: andare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: andare_4_futuro.mp3
+        - label: Imperativo presente
+          path: andare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: andare_5_imperativo.mp3
+  - renderer: forma
+    name: aprire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: aprire/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 4-2(1).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: aprire_1_presente.mp3
+        - label: Passato Prossimo
+          path: aprire/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: aprire_2_passato.mp3
+        - label: Imperfetto
+          path: aprire/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: aprire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: aprire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: aprire_4_futuro.mp3
+        - label: Imperativo presente
+          path: aprire/imperativopresente
+          images:
+            - 1(0).jpg
             - 2(3).jpg
             - 3(1).jpg
             - 4(2).jpg
             - 5(3).jpg
             - 6(1).jpg
           solution: 0.jpg
-          audio: Parlare_1_passato_prossimo.MP3
-
+          audio: aprire_5_imperativo.mp3
+  - renderer: forma
+    name: avere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: avere/presente
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: avere_1_presente.mp3
+        - label: Passato Prossimo
+          path: avere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: avere_2_passato.mp3
+        - label: Imperfetto
+          path: avere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: avere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: avere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: avere_4_futuro.mp3
+        - label: Imperativo presente
+          path: avere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: avere_5_imperativo.mp3
+  - renderer: forma
+    name: ballare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: ballare/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ballare_1_presente.mp3
+        - label: Passato Prossimo
+          path: ballare/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: ballare_2_passato.mp3
+        - label: Imperfetto
+          path: ballare/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ballare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: ballare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ballare_4_futuro.mp3
+        - label: Imperativo presente
+          path: ballare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ballare_5_imperativo.mp3
+  - renderer: forma
+    name: bere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: bere/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: bere_1_presente.mp3
+        - label: Passato Prossimo
+          path: bere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: bere_2_passato.mp3
+        - label: Imperfetto
+          path: bere/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: bere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: bere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: bere_4_futuro.mp3
+        - label: Imperativo presente
+          path: bere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: bere_5_imperativo.mp3
+  - renderer: forma
+    name: capire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: capire/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: capire_1_presente.mp3
+        - label: Passato Prossimo
+          path: capire/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: capire_2_passato.mp3
+        - label: Imperfetto
+          path: capire/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: capire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: capire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: capire_4_futuro.mp3
+        - label: Imperativo presente
+          path: capire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: capire_5_imperativo.mp3
+  - renderer: forma
+    name: cercare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: cercare/presente
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: cercare_1_presente.mp3
+        - label: Passato Prossimo
+          path: cercare/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: cercare_2_passato.mp3
+        - label: Imperfetto
+          path: cercare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: cercare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: cercare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: cercare_4_futuro.mp3
+        - label: Imperativo presente
+          path: cercare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: cercare_5_imperativo.mp3
+  - renderer: forma
+    name: chiamare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: chiamare/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: chiamare_1_presente.mp3
+        - label: Passato Prossimo
+          path: chiamare/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: chiamare_2_passato.mp3
+        - label: Imperfetto
+          path: chiamare/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: chiamare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: chiamare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: chiamare_4_futuro.mp3
+        - label: Imperativo presente
+          path: chiamare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: chiamare_5_imperativo.mp3
+  - renderer: forma
+    name: chiedere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: chiedere/presente
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: chiedere_1_presente.mp3
+        - label: Passato Prossimo
+          path: chiedere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: chiedere_2_passato.mp3
+        - label: Imperfetto
+          path: chiedere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: chiedere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: chiedere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: chiedere_4_futuro.mp3
+        - label: Imperativo presente
+          path: chiedere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: chiedere_5_imperativo.mp3
+  - renderer: forma
+    name: chiudere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: chiudere/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: chiudere_1_presente.mp3
+        - label: Passato Prossimo
+          path: chiudere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: chiudere_2_passato.mp3
+        - label: Imperfetto
+          path: chiudere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: chiudere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: chiudere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: chiudere_4_futuro.mp3
+        - label: Imperativo presente
+          path: chiudere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: chiudere_5_imperativo.mp3
+  - renderer: forma
+    name: conoscere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: conoscere/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: conoscere_1_presente.mp3
+        - label: Passato Prossimo
+          path: conoscere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: conoscere_2_passato.mp3
+        - label: Imperfetto
+          path: conoscere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: conoscere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: conoscere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: conoscere_4_futuro.mp3
+        - label: Imperativo presente
+          path: conoscere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: conoscere_5_imperativo.mp3
+  - renderer: forma
+    name: correre
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (avere)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (essere)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: correre/presente
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: correre_1_presente.mp3
+        - label: Passato Prossimo (avere)
+          path: correre/passatoprossimo/avere
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: correre_2_passato_общее.mp3
+        - label: Passato Prossimo (essere)
+          path: correre/passatoprossimo/essere
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+            - 8(2).jpg
+            - 9(3).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: correre_2_passato_женск.mp3
+        - label: Imperfetto
+          path: correre/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: correre_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: correre/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: correre_4_futuro.mp3
+        - label: Imperativo presente
+          path: correre/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: correre_5_imperativo.mp3
+  - renderer: forma
+    name: credere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: credere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: credere_1_presente.mp3
+        - label: Passato Prossimo
+          path: credere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: credere_2_passato.mp3
+        - label: Imperfetto
+          path: credere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: credere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: credere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: credere_4_futuro.mp3
+        - label: Imperativo presente
+          path: credere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: credere_5_imperativo.mp3
+  - renderer: forma
+    name: crescere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (avere)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (essere)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: crescere/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: crescere_1_presente.mp3
+        - label: Passato Prossimo (avere)
+          path: crescere/passatoprossimo/avere
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: crescere_2_passato_общее.mp3
+        - label: Passato Prossimo (essere)
+          path: crescere/passatoprossimo/essere
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+            - 8(2).jpg
+            - 9(1).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: crescere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: crescere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: crescere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: crescere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: crescere_4_futuro.mp3
+        - label: Imperativo presente
+          path: crescere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: crescere_5_imperativo.mp3
+  - renderer: forma
+    name: dare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dare/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dare_1_presente.mp3
+        - label: Passato Prossimo
+          path: dare/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: dare_2_passato.mp3
+        - label: Imperfetto
+          path: dare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dare/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dare_4_futuro.mp3
+        - label: Imperativo presente
+          path: dare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dare_5_imperativo.mp3
+  - renderer: forma
+    name: dimenticare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dimenticare/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dimenticare_1_presente.mp3
+        - label: Passato Prossimo
+          path: dimenticare/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: dimenticare_2_passato.mp3
+        - label: Imperfetto
+          path: dimenticare/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dimenticare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dimenticare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dimenticare_4_futuro.mp3
+        - label: Imperativo presente
+          path: dimenticare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dimenticare_5_imperativo.mp3
+  - renderer: forma
+    name: dipendere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dipendere/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dipendere_1_presente.mp3
+        - label: Passato Prossimo
+          path: dipendere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+            - 8(1).jpg
+            - 9(2).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: dipendere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: dipendere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dipendere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dipendere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dipendere_4_futuro.mp3
+        - label: Imperativo presente
+          path: dipendere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dipendere_5_imperativo.mp3
+  - renderer: forma
+    name: dire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dire/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dire_1_presente.mp3
+        - label: Passato Prossimo
+          path: dire/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: dire_2_passato.mp3
+        - label: Imperfetto
+          path: dire/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dire/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dire_4_futuro.mp3
+        - label: Imperativo presente
+          path: dire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dire_5_imperativo.mp3
+  - renderer: forma
+    name: dormire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dormire/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dormire_1_presente.mp3
+        - label: Passato Prossimo
+          path: dormire/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: dormire_2_passato.mp3
+        - label: Imperfetto
+          path: dormire/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: dormire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dormire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dormire_4_futuro.mp3
+        - label: Imperativo presente
+          path: dormire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dormire_5_imperativo.mp3
+  - renderer: forma
+    name: dovere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: dovere/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dovere_1_presente.mp3
+        - label: Passato Prossimo
+          path: dovere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: dovere_2_passato.mp3
+        - label: Imperfetto
+          path: dovere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: dovere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: dovere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: dovere_4_futuro.mp3
+  - renderer: forma
+    name: essere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: essere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: essere_1_presente.mp3
+        - label: Passato Prossimo
+          path: essere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+            - 8(2).jpg
+            - 9(3).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: essere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: essere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: essere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: essere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: essere_4_futuro.mp3
+        - label: Imperativo presente
+          path: essere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: essere_5_imperativo.mp3
+  - renderer: forma
+    name: fare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: fare/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: fare_1_presente.mp3
+        - label: Passato Prossimo
+          path: fare/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: fare_2_passato.mp3
+        - label: Imperfetto
+          path: fare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: fare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: fare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: fare_4_futuro.mp3
+        - label: Imperativo presente
+          path: fare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: fare_5_imperativo.mp3
+  - renderer: forma
+    name: finire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (avere)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (essere)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: finire/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: finire_1_presente.mp3
+        - label: Passato Prossimo (avere)
+          path: finire/passatoprossimo/avere
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: finire_2_passato_общ.mp3
+        - label: Passato Prossimo (essere)
+          path: finire/passatoprossimo/essere
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+            - 8(3).jpg
+            - 9(1).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: finire_2_passato_женск.mp3
+        - label: Imperfetto
+          path: finire/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: finire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: finire/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: finire_4_futuro.mp3
+        - label: Imperativo presente
+          path: finire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: finire_5_imperativo.mp3
+  - renderer: forma
+    name: iniziare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (avere)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (essere)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: iniziare/presente
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: iniziare_1_presente.mp3
+        - label: Passato Prossimo (avere)
+          path: iniziare/passatoprossimo/avere
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: iniziare_2_passato.mp3
+        - label: Passato Prossimo (essere)
+          path: iniziare/passatoprossimo/essere
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+            - 8(3).jpg
+            - 9(3).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: iniziare_2_passato_женск.mp3
+        - label: Imperfetto
+          path: iniziare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: iniziare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: iniziare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: iniziare_4_futuro.mp3
+        - label: Imperativo presente
+          path: iniziare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: iniziare_5_imperativo.mp3
   - renderer: forma
     name: lavorare
     menu:
-      - "{{blue_dot}} Presente (...)"
-      - "{{green_dot}}/{{red_dot}} Passato Prossimo (...)"
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
     params:
-      translation: "Работать"
+      translation: Работать
       tenses:
         - label: Presente
-          path: Level 1/2 - Lavorare/Presente
+          text_from: forma_text
+          path: lavorare/presente
           images:
             - 1(2).jpg
-            - 2(3).jpg
-            - 3(1).jpg
-            - 4(2).jpg
-            - 5(3).jpg
-            - 6(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
           solution: 0.jpg
-          audio: Parlare_1_presente.MP3
+          audio: lavorare_1_presente.mp3
         - label: Passato Prossimo
-          path: Level 1/2 - Lavorare/Passato Prossimo
+          path: lavorare/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: lavorare_2_passato.mp3
+        - label: Imperfetto
+          path: lavorare/imperfetto
           images:
             - 1(2).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: lavorare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: lavorare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: lavorare_4_futuro.mp3
+        - label: Imperativo presente
+          path: lavorare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: lavorare_5_imperativo.mp3
+  - renderer: forma
+    name: leggere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: leggere/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: leggere_1_presente.mp3
+        - label: Passato Prossimo
+          path: leggere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: leggere_2_passato.mp3
+        - label: Imperfetto
+          path: leggere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: leggere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: leggere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: leggere_4_futuro.mp3
+        - label: Imperativo presente
+          path: leggere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: leggere_5_imperativo.mp3
+  - renderer: forma
+    name: mangiare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: mangiare/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: mangiare_1_presente.mp3
+        - label: Passato Prossimo
+          path: mangiare/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: mangiare_2_passato.mp3
+        - label: Imperfetto
+          path: mangiare/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: mangiare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: mangiare/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: mangiare_4_futuro.mp3
+        - label: Imperativo presente
+          path: mangiare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: mangiare_5_imperativo.mp3
+  - renderer: forma
+    name: mettere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: mettere/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: mettere_1_presente.mp3
+        - label: Passato Prossimo
+          path: mettere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 3-1(2).jpg
+            - 4-1(1).jpg
+            - 4(3).jpg
+            - 5-1(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 6-1(3).jpg
+            - 7-1(3).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: mettere_2_passato.mp3
+        - label: Imperfetto
+          path: mettere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: mettere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: mettere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: mettere_4_futuro.mp3
+        - label: Imperativo presente
+          path: mettere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: mettere_5_imperativo.mp3
+  - renderer: forma
+    name: nascere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: nascere/presente
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: nascere_1_presente.mp3
+        - label: Passato Prossimo
+          path: nascere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+            - 8(1).jpg
+            - 9(3).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: nascere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: nascere/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: nascere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: nascere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: nascere_4_futuro.mp3
+        - label: Imperativo presente
+          path: nascere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: nascere_5_imperativo.mp3
+  - renderer: forma
+    name: partire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: partire/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: partire_1_presente.mp3
+        - label: Passato Prossimo
+          path: partire/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(2).jpg
+            - 8(1).jpg
+            - 9(2).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: partire_2_passato_женск.mp3
+        - label: Imperfetto
+          path: partire/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: partire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: partire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: partire_4_futuro.mp3
+        - label: Imperativo presente
+          path: partire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: partire_5_imperativo.mp3
+  - renderer: forma
+    name: piacere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: piacere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: piacere_1_presenete.mp3
+        - label: Passato Prossimo
+          path: piacere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+            - 7(2).jpg
+            - 8(3).jpg
+            - 9(3).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: piacere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: piacere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: piacere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: piacere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: piacere_4_futuro.mp3
+        - label: Imperativo presente
+          path: piacere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: piacere_5_imperativo.mp3
+  - renderer: forma
+    name: portare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: portare/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: portare_1_presente.mp3
+        - label: Passato Prossimo
+          path: portare/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: portare_2_passato.mp3
+        - label: Imperfetto
+          path: portare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: portare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: portare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: portare_4_futuro.mp3
+        - label: Imperativo presente
+          path: portare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: portare_5_imperativo.mp3
+  - renderer: forma
+    name: potere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: potere/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: potere_1_presente.mp3
+        - label: Passato Prossimo
+          path: potere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: potere_2_passato.mp3
+        - label: Imperfetto
+          path: potere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: potere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: potere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: potere_4_futuro.mp3
+  - renderer: forma
+    name: prendere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: prendere/presente
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: prendere_1_presente.mp3
+        - label: Passato Prossimo
+          path: prendere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: prendere_2_passato.mp3
+        - label: Imperfetto
+          path: prendere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: prendere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: prendere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: prendere_4_futuro.mp3
+        - label: Imperativo presente
+          path: prendere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: prendere_5_imperativo.mp3
+  - renderer: forma
+    name: ridere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: ridere/presente
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: ridere_1_presente.mp3
+        - label: Passato Prossimo
+          path: ridere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(2).jpg
+          solution: 0.jpg
+          audio: ridere_2_passato.mp3
+        - label: Imperfetto
+          path: ridere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: ridere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: ridere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: ridere_4_futuro.mp3
+        - label: Imperativo presente
+          path: ridere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: ridere_5_imperativo.mp3
+  - renderer: forma
+    name: ripetere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: ripetere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ripetere_1_presente.mp3
+        - label: Passato Prossimo
+          path: ripetere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: ripetere_2_passato.mp3
+        - label: Imperfetto
+          path: ripetere/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: ripetere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: ripetere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: ripetere_4_futuro.mp3
+        - label: Imperativo presente
+          path: ripetere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: ripetere_5_imperativo.mp3
+  - renderer: forma
+    name: rispondere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: rispondere/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: rispondere_1_presente.mp3
+        - label: Passato Prossimo
+          path: rispondere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: rispondere_2_passato.mp3
+        - label: Imperfetto
+          path: rispondere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: rispondere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: rispondere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: rispondere_4_futuro.mp3
+        - label: Imperativo presente
+          path: rispondere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: rispondere_5_imperativo.mp3
+  - renderer: forma
+    name: sapere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: sapere/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: sapere_1_presente.mp3
+        - label: Passato Prossimo
+          path: sapere/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6-2(3).jpg
+            - 6(3).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: sapere_2_passato.mp3
+        - label: Imperfetto
+          path: sapere/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: sapere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: sapere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: sapere_4_futuro.mp3
+        - label: Imperativo presente
+          path: sapere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: sapere_5_imperativo.mp3
+  - renderer: forma
+    name: scrivere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: scrivere/presente
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: scrivere_1_presente.mp3
+        - label: Passato Prossimo
+          path: scrivere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: scrivere_2_passato.mp3
+        - label: Imperfetto
+          path: scrivere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: scrivere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: scrivere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: scrivere_4_futuro.mp3
+        - label: Imperativo presente
+          path: scrivere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: scrivere_5_imperativo.mp3
+  - renderer: forma
+    name: sentire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: sentire/presente
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: sentire_1_presente.mp3
+        - label: Passato Prossimo
+          path: sentire/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: sentire_2_passato.mp3
+        - label: Imperfetto
+          path: sentire/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: sentire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: sentire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: sentire_4_futuro.mp3
+        - label: Imperativo presente
+          path: sentire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: sentire_5_imperativo.mp3
+  - renderer: forma
+    name: stare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: stare/presente
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: stare_1_presente.mp3
+        - label: Passato Prossimo
+          path: stare/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+            - 7(1).jpg
+            - 8(1).jpg
+            - 9(1).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: stare_2_passato_женск.mp3
+        - label: Imperfetto
+          path: stare/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: stare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: stare/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: stare_4_futuro.mp3
+        - label: Imperativo presente
+          path: stare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: stare_5_imperativo.mp3
+  - renderer: forma
+    name: studiare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: studiare/presente
+          images:
+            - 1(3).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: studiare_1_presente.mp3
+        - label: Passato Prossimo
+          path: studiare/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: studiare_2_passato.mp3
+        - label: Imperfetto
+          path: studiare/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: studiare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: studiare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: studiare_4_futuro.mp3
+        - label: Imperativo presente
+          path: studiare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: studiare_5_imperativo.mp3
+  - renderer: forma
+    name: tornare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: tornare/presente
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: tornare_1_presente.mp3
+        - label: Passato Prossimo
+          path: tornare/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+            - 7(1).jpg
+            - 8(1).jpg
+            - 9(3).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: tornare_2_passato_женск.mp3
+        - label: Imperfetto
+          path: tornare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: tornare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: tornare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: tornare_4_futuro.mp3
+        - label: Imperativo presente
+          path: tornare/imperativopresente
+          images:
+            - 1(0).jpg
             - 2(3).jpg
             - 3(1).jpg
             - 4(2).jpg
             - 5(3).jpg
             - 6(1).jpg
           solution: 0.jpg
-          audio: Parlare_1_passato_prossimo.MP3
+          audio: tornare_5_imperativo.mp3
+  - renderer: forma
+    name: trovare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: trovare/presente
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: trovare_1_presente.mp3
+        - label: Passato Prossimo
+          path: trovare/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: trovare_2_passato.mp3
+        - label: Imperfetto
+          path: trovare/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: trovare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: trovare/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: trovare_4_futuro.mp3
+        - label: Imperativo presente
+          path: trovare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: trovare_5_imperativo.mp3
+  - renderer: forma
+    name: vendere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: vendere/presente
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: vendere_1_presente.mp3
+        - label: Passato Prossimo
+          path: vendere/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: vendere_2_passato.mp3
+        - label: Imperfetto
+          path: vendere/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: vendere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: vendere/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: vendere_4_futuro.mp3
+        - label: Imperativo presente
+          path: vendere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: vendere_5_imperativo.mp3
+  - renderer: forma
+    name: venire
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: venire/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: venire_1_presente.mp3
+        - label: Passato Prossimo
+          path: venire/passatoprossimo
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(3).jpg
+            - 8(2).jpg
+            - 9(1).jpg
+            - 10(2).jpg
+          solution: 0.jpg
+          audio: venire_2_passato_женск.mp3
+        - label: Imperfetto
+          path: venire/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: venire_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: venire/futurosemplice
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: venire_4_futuro.mp3
+        - label: Imperativo presente
+          path: venire/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: venire_5_imperativo.mp3
+  - renderer: forma
+    name: viaggiare
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: viaggiare/presente
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: viaggiare_1_presente.mp3
+        - label: Passato Prossimo
+          path: viaggiare/passatoprossimo
+          images:
+            - 1(1).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: viaggiare_2_passato.mp3
+        - label: Imperfetto
+          path: viaggiare/imperfetto
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: viaggiare_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: viaggiare/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: viaggiare_4_futuro.mp3
+        - label: Imperativo presente
+          path: viaggiare/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(3).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: viaggiare_5_imperativo.mp3
+  - renderer: forma
+    name: vivere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (avere)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (essere)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: vivere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: vivere_1_presente.mp3
+        - label: Passato Prossimo (avere)
+          path: vivere/passatoprossimo/avere
+          images:
+            - 1(1).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(1).jpg
+          solution: 0.jpg
+          audio: vivere_2_passato_общее.mp3
+        - label: Passato Prossimo (essere)
+          path: vivere/passatoprossimo/essere
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(2).jpg
+            - 5(3).jpg
+            - 6(2).jpg
+            - 7(2).jpg
+            - 8(3).jpg
+            - 9(1).jpg
+            - 10(1).jpg
+          solution: 0.jpg
+          audio: vivere_2_passato_женск.mp3
+        - label: Imperfetto
+          path: vivere/imperfetto
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: vivere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: vivere/futurosemplice
+          images:
+            - 1(1).jpg
+            - 2(3).jpg
+            - 3(3).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: vivere_4_futuro.mp3
+        - label: Imperativo presente
+          path: vivere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(2).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: vivere_5_imperativo.mp3
+  - renderer: forma
+    name: volere
+    menu:
+      - '{{blue_dot}} Presente (...)'
+      - '{{green_dot}}/{{red_dot}} Passato Prossimo (...)'
+      - '{{yellow_dot}} Imperfetto (...)'
+      - '{{violet_dot}} Futuro Semplice (...)'
+      - '{{orange_dot}} Imperativo presente (...)'
+    params:
+      translation: ''
+      tenses:
+        - label: Presente
+          text_from: forma_text
+          path: volere/presente
+          images:
+            - 1(2).jpg
+            - 2(2).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(3).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: volere_1_presente.mp3
+        - label: Passato Prossimo
+          path: volere/passatoprossimo
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(2).jpg
+            - 4(2).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+            - 7(3).jpg
+          solution: 0.jpg
+          audio: volere_2_passato.mp3
+        - label: Imperfetto
+          path: volere/imperfetto
+          images:
+            - 1(2).jpg
+            - 2(3).jpg
+            - 3(1).jpg
+            - 4(1).jpg
+            - 5(2).jpg
+            - 6(1).jpg
+          solution: 0.jpg
+          audio: volere_3_imperfetto.mp3
+        - label: Futuro Semplice
+          path: volere/futurosemplice
+          images:
+            - 1(3).jpg
+            - 2(1).jpg
+            - 3(3).jpg
+            - 4(1).jpg
+            - 5(1).jpg
+            - 6(2).jpg
+          solution: 0.jpg
+          audio: volere_4_futuro.mp3
+        - label: Imperativo presente
+          path: volere/imperativopresente
+          images:
+            - 1(0).jpg
+            - 2(2).jpg
+            - 3(1).jpg
+            - 4(3).jpg
+            - 5(1).jpg
+            - 6(3).jpg
+          solution: 0.jpg
+          audio: volere_5_imperativo.mp3
 
 end:
   renderer: end
@@ -218,13 +4293,7 @@ verbs_intro: |
   {{yellow_dot}} Imperfetto (...)
   {{violet_dot}} Futuro Semplice (...)
   {{orange_dot}} Imperativo presente (...)
-  
+
 forma_text:
   - "Давай 1...."
   - "Давай 2...."
-
-# Testi del renderer q_a
-q_a_correct:
-  - QA giusto!
-q_a_wrong:
-  - QA sbagliato!
